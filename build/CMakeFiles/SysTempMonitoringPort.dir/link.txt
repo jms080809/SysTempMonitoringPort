@@ -1,1 +1,0 @@
-/usr/bin/gcc -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/SysTempMonitoringPort.dir/link.d CMakeFiles/SysTempMonitoringPort.dir/main.c.o CMakeFiles/SysTempMonitoringPort.dir/systemp.c.o CMakeFiles/SysTempMonitoringPort.dir/buf_init.c.o -o SysTempMonitoringPort  -ldl /usr/lib64/libhidapi-hidraw.so
