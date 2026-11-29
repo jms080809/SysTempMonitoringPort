@@ -1,0 +1,3 @@
+/home/jms08/CLionProjects/SysTempMonitoringPort/build/CMakeFiles/SysTempMonitoringPort.dir
+/home/jms08/CLionProjects/SysTempMonitoringPort/build/CMakeFiles/edit_cache.dir
+/home/jms08/CLionProjects/SysTempMonitoringPort/build/CMakeFiles/rebuild_cache.dir
